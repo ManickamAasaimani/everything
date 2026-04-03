@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Position in CSS</title>
+
+<style>
+*{
+    box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  body {
+    background-color: rgb(45, 53, 56);
+  }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    background-color: lightgreen;
+  }
+}
+
+
+
+/* static */
+.static{
+  padding: 20px;
+  position: relative;
+ top: 10px;
+  left: 25px;
+  
+  color: black;
+  background: wheat;
+}
+
+/* Sticky Navbar */
+.nav{
+    height: 100px;
+    background-color: rgb(159, 212, 212);
+    position: sticky;
+    top: 0;
+    overflow: auto;
+     
+}
+
+/* Parent container */
+.parent{
+    height: 300px;
+    width: 300px;
+    background-color: blue;
+    position: relative;
+    margin-left: 400px;
+    
+}
+
+/* Absolute child */
+.child{
+    background-color: blueviolet;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+/* Fixed heading */
+h1{
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: rgb(201, 135, 135);
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav"></div>
+
+<div class="parent">
+    <div class="child"></div>
+</div>
+
+<h1>Position in CSS</h1>
+
+<p style="max-height:200px; overflow:auto;">
+Lorem ipsum dolor sit amet consectetur adipisicing elit...
+</p>
+<p class="static">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum, cumque. Dignissimos error ipsum distinctio consequuntur accusantium explicabo fugit cum laboriosam. Sunt consectetur, totam voluptatem iure minus eos similique ut nobis.</p>
+<img src="./img/bg.jpg" alt="">
+</body>
+</html>

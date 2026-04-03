@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> properties</title>
+</head>
+<style>
+    .container{
+        height: 700px;
+        border: 5px solid green;
+        /* display: flex;
+        justify-content:center;
+        align-items: center; */
+        background-color: yellow;
+
+    }
+    .box{
+        color: white;
+        height: 200px;
+        width: 200px;
+        border: 5px solid red;
+        background-color: black;
+        /* transition-delay: 1s;
+        transition-duration: 2s;
+        transition-timing-function: cubic-bezier(0,-0.33, 0.71,-0.05); */
+         /* transition: all 2s 1s ease-in; */
+
+
+         /* animation */
+         animation-name: demo;
+         animation-duration: 3s;
+         animation-delay: 1s;
+         animation-timing-function: linear;
+         animation-iteration-count: 2;
+         animation-fill-mode: forwards;
+         animation-direction: alternate-reverse;
+
+         position: relative;
+    }
+      
+    @keyframes demo{
+        0%{
+            left: 0px;
+            top: 0px;
+        }
+        50%{
+            background-color: red;
+            transform: scale(0.5);
+        }
+        100%{
+            left: 800px;
+            top: 0px;
+
+        }
+    }
+/* .box:hover{
+
+    background-color: pink;
+    cursor: pointer;
+    /* border-radius: 50%; */
+
+    /* transform: scale(2.5); */
+    /* transform: rotateY(180deg); */
+    /* transform: translateY(100px); */
+/* }  */
+
+</style>
+<body>
+    
+
+    <div class="container">
+    <div class="box" >12345 <h1>Manickam</h1></div>
+
+</div>
+
+        
+</body>
+</html>

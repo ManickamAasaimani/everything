@@ -1,0 +1,44 @@
+#head2{
+    background-color: yellow;
+}
+.head1{
+    background-color: BLUE;
+}
+
+/* element*/
+p{
+    background-color: red;
+    font-size: 10px;
+    
+}
+
+/* class */
+
+.para{
+    background-color: green;
+}
+
+/* id */
+#paraid{
+    background-color: yellow;
+}
+
+/* universel */
+
+*{
+    font-size: 50px;
+}
+
+/* grouping selecter */
+
+h1,h2,p{
+    color: white;
+}
+
+/* attribute selecter */
+
+input[type='text']{
+    font-size: 20px;
+    background-color: red;
+    color: white;
+}
